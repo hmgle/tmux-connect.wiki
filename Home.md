@@ -12,6 +12,10 @@ tmux-connect is a Go-based local tmux bridge that allows you to control existing
 
 **Key principle**: tmux is the source of truth. The bridge attaches to existing panes only — it does not create them.
 
+Demo:
+
+https://github.com/user-attachments/assets/4c8aeea9-2d0c-4e5c-8f33-621c5391bf93
+
 ## Quick Start
 
 ```bash
